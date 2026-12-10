@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Networking Checkpoint Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="start" class="screen">
+    <h1>Networking Checkpoint Quiz</h1>
+    <p>12 questions on the OSI and TCP/IP models, Ethernet, switching, routing, ports and subnetting. You will see a full review at the end.</p>
+    <label for="name">Your name</label>
+    <input id="name" type="text" autocomplete="name" placeholder="First and last name">
+    <p id="nameErr" class="err" hidden>Enter your name to begin.</p>
+    <button id="startBtn">Start quiz</button>
+  </section>
+
+  <section id="quiz" class="screen" hidden>
+    <div class="bar"><div id="fill"></div></div>
+    <p id="progress"></p>
+    <h2 id="qText"></h2>
+    <pre id="exhibit" class="exhibit" hidden></pre>
+    <p id="hint" class="hint"></p>
+    <div id="answers"></div>
+    <p id="ansErr" class="err" hidden></p>
+    <div class="nav">
+      <button id="backBtn" class="secondary">Back</button>
+      <button id="nextBtn">Next</button>
+    </div>
+  </section>
+
+  <section id="results" class="screen" hidden>
+    <h1 id="score"></h1>
+    <p id="emailStatus" class="status"></p>
+    <div id="mailFallback" hidden>
+      <a id="mailLink" class="btn" href="#">Email my results</a>
+    </div>
+    <div id="review"></div>
+    <button id="retryBtn" class="secondary">Retake quiz</button>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>
